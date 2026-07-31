@@ -1,0 +1,24 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  min-height: 82px;
+  padding: 0 6.5vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  background: rgba(249, 250, 247, .94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e4e9e2;
+}
+.brand { display: flex; align-items: center; gap: 10px; font: 800 19px/1 'Manrope', sans-serif; text-decoration: none; letter-spacing: -.8px; }
+.brand > span:last-child > span { color: #16877f; }
+.brand-mark { width: 28px; height: 27px; display: flex; align-items: end; gap: 3px; }
+.brand-mark i { display: block; width: 7px; background: #16877f; border-radius: 5px 5px 1px 1px; transform: skewY(-15deg); }
+.brand-mark i:nth-child(1) { height: 13px; background: #b5d579; }.brand-mark i:nth-child(2) { height: 21px; }.brand-mark i:nth-child(3) { height: 27px; background: #173c4d; }
+.navbar nav { display: flex; align-items: center; gap: 30px; }
+.navbar nav a { color: #586270; font-size: 14px; font-weight: 600; text-decoration: none; }
+.navbar nav a:hover, .navbar nav a.active { color: #16877f; }
+.nav-cta { background: #173c4d; color: white; padding: 12px 17px; border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 700; }.nav-cta span { margin-left: 7px; color: #b5d579; }
+@media (max-width: 720px) { .navbar { padding: 0 22px; min-height: 70px; }.navbar nav { display: none; }.nav-cta { padding: 10px 12px; } }
